@@ -1,0 +1,20 @@
+# Model weights, adapters, and checkpoints
+Qwen2.5-3B/
+qwen2.5-3b-coder-lora/
+qwen2.5-3b-coder-unsloth/
+*.safetensors
+*.bin
+*.pt
+
+# Datasets and evaluation logs
+data/
+*.jsonl
+
+# Caches and Python artifacts
+unsloth_compiled_cache/
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.DS_Store
